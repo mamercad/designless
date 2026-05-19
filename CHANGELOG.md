@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-05-19
+
+### Added
+
+- **Hermes Agent CLI skins**: `hermes/designless-light.yaml` and `hermes/designless-dark.yaml`, with install and activation guidance in `hermes/README.md`
+- **Hermes Dashboard skins**: `web/designless-light.css` and `web/designless-dark.css`, with framework-agnostic dashboard token guidance in `web/README.md`
+
+### Changed
+
+- **Marketing site** (`assets/index.html`): updated target count and coverage grid to include Slack, Hermes Agent, and Hermes Dashboard app skins
+- **Target inventory** (`docs/TARGETS.md`): expanded to **16** complete targets and grouped app skins together
+- **VS Code package metadata**: bumped extension package version to **1.2.0** for the release tag
+
 ## [1.1.0] - 2026-05-07
 
 ### Added
@@ -53,7 +66,8 @@ Early snapshot before stable versioning.
 - Shared color palette definitions (JSON)
 - Installation guide (README.md), architecture docs (docs/ARCHITECTURE.md), target manifest (docs/TARGETS.md)
 
-[Unreleased]: https://github.com/mamercad/designless/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/mamercad/designless/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/mamercad/designless/releases/tag/v1.2.0
 [1.1.0]: https://github.com/mamercad/designless/releases/tag/v1.1.0
 [1.0.0]: https://github.com/mamercad/designless/releases/tag/v1.0.0
 [0.0.1]: https://github.com/mamercad/designless/releases/tag/v0.0.1
