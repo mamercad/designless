@@ -34,7 +34,9 @@ MAPS := \
 	neovim/colors/designless-light.lua%$(CFG_HOME)/nvim/colors/designless-light.lua \
 	neovim/colors/designless-dark.lua%$(CFG_HOME)/nvim/colors/designless-dark.lua \
 	vim/colors/designless-light.vim%$(HOME)/.vim/colors/designless-light.vim \
-	vim/colors/designless-dark.vim%$(HOME)/.vim/colors/designless-dark.vim
+	vim/colors/designless-dark.vim%$(HOME)/.vim/colors/designless-dark.vim \
+	webui/designless-light.css%$(HOME)/.hermes/webui/extensions/designless-light.css \
+	webui/designless-dark.css%$(HOME)/.hermes/webui/extensions/designless-dark.css
 
 .PHONY: backup install install-light install-dark restore env-light env-dark lint lint-md lint-yaml lint-json wallpapers-solid-logo
 

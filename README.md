@@ -38,7 +38,7 @@ Designless is a warm-monochrome design system for building cohesive themes acros
 | **Apps** | | |
 | Slack | ✅ Complete | [slack/](slack/) (manual paste; not deployed by `make install`) |
 | Hermes Agent skins | ✅ Complete | [hermes/](hermes/) |
-| Hermes Dashboard skins | ✅ Complete | [web/](web/) |
+| Hermes WebUI skins | ✅ Complete | [webui/](webui/) |
 
 ## Terminal Screenshots
 
@@ -97,7 +97,7 @@ eval "$(make env-dark)"
 
 #### Deployment Map
 
-The `install` target copies **24 files** across 12 tools to canonical config locations.
+The `install` target copies **26 files** across 13 tools to canonical config locations.
 Slack sidebar themes live under [slack/](slack/) and are applied by pasting the comma-separated strings into Slack ([slack/README.md](slack/README.md)); they are not copied by `make install`.
 
 In the table below, `~/.config` means `XDG_CONFIG_HOME` when set, otherwise `~/.config`.
@@ -128,6 +128,8 @@ In the table below, `~/.config` means `XDG_CONFIG_HOME` when set, otherwise `~/.
 | 22 | `neovim/colors/designless-dark.lua` | `~/.config/nvim/colors/designless-dark.lua` |
 | 23 | `vim/colors/designless-light.vim` | `~/.vim/colors/designless-light.vim` |
 | 24 | `vim/colors/designless-dark.vim` | `~/.vim/colors/designless-dark.vim` |
+| 25 | `webui/designless-light.css` | `~/.hermes/webui/extensions/designless-light.css` |
+| 26 | `webui/designless-dark.css` | `~/.hermes/webui/extensions/designless-dark.css` |
 
 Backups are stored in `backups/YYYYMMDD-HHMMSS/` and are git-ignored.
 
@@ -151,6 +153,7 @@ Backups are stored in `backups/YYYYMMDD-HHMMSS/` and are git-ignored.
 | **Neovim** | `~/.config/nvim/init.lua` → `vim.cmd.colorscheme("designless-dark")` |
 | **Vim** | `~/.vimrc` → `colorscheme designless-dark` |
 | **Slack** | See [slack/README.md](slack/README.md): **Preferences → Appearance → Custom theme**, paste `slack/designless-dark` or `slack/designless-light` |
+| **Hermes WebUI** | See [webui/README.md](webui/README.md): set `HERMES_WEBUI_EXTENSION_DIR` and `HERMES_WEBUI_EXTENSION_STYLESHEET_URLS` before starting WebUI |
 
 ### Adding a New Target
 

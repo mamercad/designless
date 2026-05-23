@@ -1,0 +1,81 @@
+/* Designless Dark for Hermes WebUI.
+   Source palette: ../colors/designless-dark.json
+   Load as a Hermes WebUI extension stylesheet. */
+:root,
+:root.dark {
+  --bg:#090807;
+  --sidebar:#11100E;
+  --surface:#1D1A17;
+  --main-bg:rgba(9,8,7,0.72);
+  --topbar-bg:rgba(17,16,14,0.96);
+  --border:#3D3530;
+  --border2:#5A5248;
+  --border-subtle:rgba(229,221,208,0.075);
+  --border-muted:rgba(229,221,208,0.13);
+  --text:#E5DDD0;
+  --muted:#A69B8D;
+  --strong:#FFF8EA;
+  --em:#D2C7B8;
+  --accent:#FF4719;
+  --accent-hover:#FF6A45;
+  --accent-bg:rgba(255,71,25,0.10);
+  --accent-bg-strong:rgba(255,71,25,0.20);
+  --accent-text:#FF8A6A;
+  --blue:#6FB3F5;
+  --gold:#FF4719;
+  --code-bg:#181614;
+  --code-inline-bg:rgba(255,255,255,0.07);
+  --code-text:#D8A8FF;
+  --pre-text:#E5DDD0;
+  --focus-ring:rgba(255,71,25,0.36);
+  --focus-glow:rgba(255,71,25,0.11);
+  --input-bg:rgba(255,255,255,0.045);
+  --hover-bg:rgba(255,255,255,0.065);
+  --surface-subtle:rgba(255,255,255,0.025);
+  --surface-subtle-hover:rgba(255,255,255,0.045);
+  --error:#FF6B5B;
+  --success:#7FD8A8;
+  --warning:#FFB84D;
+  --info:#6FB3F5;
+  --user-bubble-bg:#181614;
+  --user-bubble-border:#3D3530;
+  --user-bubble-text:#E5DDD0;
+  --user-bubble-placeholder:#A69B8D;
+  --user-selection-bg:rgba(255,71,25,0.30);
+  --user-selection-text:#FFF8EA;
+}
+
+:root .new-chat-btn,
+:root button.send-btn,
+:root.dark .new-chat-btn,
+:root.dark button.send-btn {
+  background:var(--accent);
+  border-color:var(--accent);
+  color:#090807;
+}
+
+:root .new-chat-btn:hover,
+:root button.send-btn:hover,
+:root.dark .new-chat-btn:hover,
+:root.dark button.send-btn:hover {
+  background:var(--accent-hover);
+  border-color:var(--accent-hover);
+  color:#090807;
+}
+
+:root .session-item.active,
+:root.dark .session-item.active {
+  border-left:2px solid var(--accent);
+}
+
+:root .tool-card,
+:root.dark .tool-card {
+  background:rgba(255,255,255,0.03);
+  border-color:var(--border);
+}
+
+:root .tool-card-running,
+:root.dark .tool-card-running {
+  background:var(--accent-bg);
+  border-color:var(--accent-bg-strong);
+}

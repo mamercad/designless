@@ -1,0 +1,73 @@
+/* Designless Light for Hermes WebUI.
+   Source palette: ../colors/designless-light.json
+   Load as a Hermes WebUI extension stylesheet. */
+:root {
+  --bg:#FFFFFF;
+  --sidebar:#F7F4F0;
+  --surface:#FFFFFF;
+  --main-bg:rgba(255,255,255,0.72);
+  --topbar-bg:rgba(247,244,240,0.96);
+  --border:#E8E4DF;
+  --border2:#DDD7D1;
+  --border-subtle:rgba(17,17,17,0.08);
+  --border-muted:rgba(17,17,17,0.14);
+  --text:#111111;
+  --muted:#6B6560;
+  --strong:#111111;
+  --em:#3A3530;
+  --accent:#FF4719;
+  --accent-hover:#D93610;
+  --accent-bg:rgba(255,71,25,0.08);
+  --accent-bg-strong:rgba(255,71,25,0.16);
+  --accent-text:#B82B0B;
+  --blue:#1050A0;
+  --gold:#FF4719;
+  --code-bg:#F4F1ED;
+  --code-inline-bg:rgba(17,17,17,0.06);
+  --code-text:#5A2D9A;
+  --pre-text:#111111;
+  --focus-ring:rgba(255,71,25,0.34);
+  --focus-glow:rgba(255,71,25,0.10);
+  --input-bg:rgba(17,17,17,0.035);
+  --hover-bg:rgba(17,17,17,0.055);
+  --surface-subtle:rgba(17,17,17,0.025);
+  --surface-subtle-hover:rgba(17,17,17,0.045);
+  --error:#C0000A;
+  --success:#1E6B3C;
+  --warning:#7A4A00;
+  --info:#1050A0;
+  --user-bubble-bg:#F0ECE7;
+  --user-bubble-border:#DDD7D1;
+  --user-bubble-text:#111111;
+  --user-bubble-placeholder:#6B6560;
+  --user-selection-bg:rgba(255,71,25,0.24);
+  --user-selection-text:#111111;
+}
+
+:root .new-chat-btn,
+:root button.send-btn {
+  background:var(--accent);
+  border-color:var(--accent);
+  color:#FFFFFF;
+}
+
+:root .new-chat-btn:hover,
+:root button.send-btn:hover {
+  background:var(--accent-hover);
+  border-color:var(--accent-hover);
+  color:#FFFFFF;
+}
+
+:root .session-item.active {
+  border-left:2px solid var(--accent);
+}
+
+:root .tool-card {
+  background:rgba(17,17,17,0.025);
+  border-color:var(--border);
+}
+
+:root .tool-card-running {
+  background:var(--accent-bg);
+  border-color:var(--accent-bg-strong);
+}
