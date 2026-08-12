@@ -1,0 +1,283 @@
+/* ==========================================================================
+   Designless — warm monochrome for Obsidian
+   One palette, two variants, a single molten-orange accent (#FF4719).
+   Canonical palette: https://designless.cloud (v1.2.0, MIT)
+   Dark values follow designless-dark; light follows designless-light.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Dark variant (default when Obsidian is in dark mode)
+   -------------------------------------------------------------------------- */
+.theme-dark {
+  /* Surfaces — near-black warm ladder */
+  --background-primary: #090807;
+  --background-primary-alt: #0F0D0B;
+  --background-secondary: #0F0D0B;
+  --background-secondary-alt: #151210;
+  --background-modifier-hover: #1D1A17;
+  --background-modifier-active-hover: #1D1A17;
+  --background-modifier-border: #3D3530;
+  --background-modifier-border-hover: #4F473F;
+  --background-modifier-border-focus: #FF4719;
+  --background-modifier-form-field: #13110F;
+  --background-modifier-form-field-highlighted: #1D1A17;
+  --background-modifier-box-shadow: rgba(0, 0, 0, 0.5);
+  --background-modifier-cover: rgba(9, 8, 7, 0.72);
+
+  /* Text — warm cream */
+  --text-normal: #E5DDD0;
+  --text-muted: #8A8176;
+  --text-faint: #5A5248;
+  --text-on-accent: #FFFFFF;
+  --text-on-accent-inverted: #090807;
+  --text-accent: #FF4719;
+  --text-accent-hover: #FF6B42;
+
+  /* Accent — one molten orange */
+  --accent-h: 14;
+  --accent-s: 100%;
+  --accent-l: 55%;
+  --interactive-accent: #FF4719;
+  --interactive-accent-hover: #FF6B42;
+  --interactive-accent-inverted: #090807;
+
+  /* Semantic */
+  --text-error: #FF6B5B;
+  --text-error-hover: #FF8A7D;
+  --text-success: #5AB87A;
+  --text-warning: #FFB84D;
+  --text-info: #6FB3F5;
+  --background-modifier-error: #FF6B5B;
+  --background-modifier-error-hover: #FF8A7D;
+  --background-modifier-success: #5AB87A;
+  --background-modifier-message: #1D1A17;
+
+  /* Links — the one cool note */
+  --link-color: #6FB3F5;
+  --link-color-hover: #8BC3F8;
+  --link-external-color: #6FB3F5;
+  --link-external-color-hover: #8BC3F8;
+  --link-unresolved-color: #5A5248;
+  --link-unresolved-opacity: 1;
+
+  /* Selection & search */
+  --text-selection: rgba(255, 184, 77, 0.25);
+  --text-highlight-bg: rgba(255, 184, 77, 0.3);
+  --search-result-background: rgba(255, 71, 25, 0.18);
+
+  /* Code & syntax (designless-dark semantic tokens) */
+  --code-background: #13110F;
+  --code-normal: #E5DDD0;
+  --code-comment: #5A5248;
+  --code-string: #7FD8A8;
+  --code-value: #FFB84D;
+  --code-keyword: #D8A8FF;
+  --code-tag: #6FB3F5;
+  --code-function: #7FD8D8;
+  --code-property: #6FB3F5;
+
+  /* Headings stay cream; the orange is for focus, not decoration */
+  --h1-color: #E5DDD0;
+  --h2-color: #E5DDD0;
+  --h3-color: #E5DDD0;
+  --h4-color: #E5DDD0;
+  --h5-color: #E5DDD0;
+  --h6-color: #E5DDD0;
+
+  /* Graph */
+  --graph-line: #3D3530;
+  --graph-node: #8A8176;
+  --graph-node-focused: #FF4719;
+  --graph-node-tag: #5AB87A;
+  --graph-node-attachment: #6FB3F5;
+
+  /* Scrollbars, dividers, misc chrome */
+  --divider-color: #1D1A17;
+  --divider-color-hover: #3D3530;
+  --scrollbar-bg: transparent;
+  --scrollbar-thumb-bg: #3D3530;
+  --scrollbar-active-thumb-bg: #4F473F;
+  --blockquote-border-color: #FF4719;
+  --blockquote-background-color: #0F0D0B;
+  --hr-color: #3D3530;
+  --table-border-color: #3D3530;
+  --table-header-background: #0F0D0B;
+  --table-row-background-hover: #1D1A17;
+  --checkbox-color: #FF4719;
+  --checkbox-color-hover: #FF6B42;
+  --checkbox-border-color: #5A5248;
+  --checkbox-border-color-hover: #8A8176;
+  --tag-color: #6FB3F5;
+  --tag-background: #1D1A17;
+  --tag-background-hover: #3D3530;
+  --callout-default: #6FB3F5;
+  --callout-info: #6FB3F5;
+  --callout-todo: #6FB3F5;
+  --callout-important: #FF4719;
+  --callout-warning: #FFB84D;
+  --callout-error: #FF6B5B;
+  --callout-bug: #FF6B5B;
+  --callout-success: #5AB87A;
+  --callout-question: #FFB84D;
+
+  /* Structure over decoration */
+  --border-width: 1px;
+  --radius-s: 2px;
+  --radius-m: 3px;
+  --radius-l: 4px;
+  --input-shadow: none;
+  --shadow-s: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-l: 0 10px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* --------------------------------------------------------------------------
+   Light variant
+   -------------------------------------------------------------------------- */
+.theme-light {
+  --background-primary: #FFFFFF;
+  --background-primary-alt: #F7F4F0;
+  --background-secondary: #F7F4F0;
+  --background-secondary-alt: #E8E4DF;
+  --background-modifier-hover: #E8E4DF;
+  --background-modifier-active-hover: #E8E4DF;
+  --background-modifier-border: #DDD7D1;
+  --background-modifier-border-hover: #C9C1B9;
+  --background-modifier-border-focus: #FF4719;
+  --background-modifier-form-field: #FFFFFF;
+  --background-modifier-form-field-highlighted: #F7F4F0;
+  --background-modifier-box-shadow: rgba(17, 17, 17, 0.12);
+  --background-modifier-cover: rgba(255, 255, 255, 0.75);
+
+  --text-normal: #111111;
+  --text-muted: #6B6560;
+  --text-faint: #A8A29B;
+  --text-on-accent: #FFFFFF;
+  --text-on-accent-inverted: #111111;
+  --text-accent: #CC3914;
+  --text-accent-hover: #FF4719;
+
+  --accent-h: 14;
+  --accent-s: 100%;
+  --accent-l: 55%;
+  --interactive-accent: #FF4719;
+  --interactive-accent-hover: #CC3914;
+  --interactive-accent-inverted: #FFFFFF;
+
+  --text-error: #C0000A;
+  --text-error-hover: #E0000C;
+  --text-success: #1E6B3C;
+  --text-warning: #7A4A00;
+  --text-info: #1050A0;
+  --background-modifier-error: #C0000A;
+  --background-modifier-error-hover: #E0000C;
+  --background-modifier-success: #1E6B3C;
+  --background-modifier-message: #F2EEEA;
+
+  --link-color: #1050A0;
+  --link-color-hover: #1A6ACC;
+  --link-external-color: #1050A0;
+  --link-external-color-hover: #1A6ACC;
+  --link-unresolved-color: #6B6560;
+  --link-unresolved-opacity: 1;
+
+  --text-selection: rgba(255, 184, 77, 0.35);
+  --text-highlight-bg: rgba(255, 184, 77, 0.45);
+  --search-result-background: rgba(255, 71, 25, 0.14);
+
+  --code-background: #F2EEEA;
+  --code-normal: #111111;
+  --code-comment: #6B6560;
+  --code-string: #1E6B3C;
+  --code-value: #7A4A00;
+  --code-keyword: #5A2D9A;
+  --code-tag: #1050A0;
+  --code-function: #006E6E;
+  --code-property: #1050A0;
+
+  --h1-color: #111111;
+  --h2-color: #111111;
+  --h3-color: #111111;
+  --h4-color: #111111;
+  --h5-color: #111111;
+  --h6-color: #111111;
+
+  --graph-line: #DDD7D1;
+  --graph-node: #6B6560;
+  --graph-node-focused: #FF4719;
+  --graph-node-tag: #1E6B3C;
+  --graph-node-attachment: #1050A0;
+
+  --divider-color: #E8E4DF;
+  --divider-color-hover: #DDD7D1;
+  --scrollbar-bg: transparent;
+  --scrollbar-thumb-bg: #DDD7D1;
+  --scrollbar-active-thumb-bg: #C9C1B9;
+  --blockquote-border-color: #FF4719;
+  --blockquote-background-color: #F7F4F0;
+  --hr-color: #DDD7D1;
+  --table-border-color: #DDD7D1;
+  --table-header-background: #F7F4F0;
+  --table-row-background-hover: #E8E4DF;
+  --checkbox-color: #FF4719;
+  --checkbox-color-hover: #CC3914;
+  --checkbox-border-color: #6B6560;
+  --checkbox-border-color-hover: #3A3530;
+  --tag-color: #1050A0;
+  --tag-background: #E8E4DF;
+  --tag-background-hover: #DDD7D1;
+  --callout-default: #1050A0;
+  --callout-info: #1050A0;
+  --callout-todo: #1050A0;
+  --callout-important: #FF4719;
+  --callout-warning: #7A4A00;
+  --callout-error: #C0000A;
+  --callout-bug: #C0000A;
+  --callout-success: #1E6B3C;
+  --callout-question: #7A4A00;
+
+  --border-width: 1px;
+  --radius-s: 2px;
+  --radius-m: 3px;
+  --radius-l: 4px;
+  --input-shadow: none;
+  --shadow-s: 0 1px 2px rgba(17, 17, 17, 0.07);
+  --shadow-l: 0 8px 20px rgba(17, 17, 17, 0.12);
+}
+
+/* --------------------------------------------------------------------------
+   Shared: focus states get the one accent; everything else stays monochrome
+   -------------------------------------------------------------------------- */
+body {
+  --focus-ring: 0 0 0 2px rgba(255, 71, 25, 0.45);
+}
+
+.workspace-tab-header.is-active,
+.nav-file-tag.is-active,
+.suggestion-item.is-selected,
+.menu-item.is-selected {
+  font-weight: 600;
+}
+
+/* Active note title / focused elements: the single orange moment */
+.workspace-tab-header.is-active .workspace-tab-header-inner-title,
+.nav-file-title.is-active,
+.tree-item-self.is-active {
+  color: var(--text-accent);
+}
+
+/* Block IDs, footnote refs, and other inline anchors keep the warm muted */
+.cm-hmd-internal-link,
+.internal-link {
+  text-decoration: none;
+  border-bottom: 1px dotted var(--text-faint);
+}
+
+.internal-link:hover {
+  border-bottom-style: solid;
+}
+
+/* Reading-mode horizontal rules: restrained */
+hr {
+  border: none;
+  border-top: 1px solid var(--hr-color);
+}
