@@ -26,6 +26,7 @@ Designless is a warm-monochrome design system for building cohesive themes acros
 | Kitty | ✅ Complete | [terminal/kitty/](terminal/kitty/) |
 | WezTerm | ✅ Complete | [terminal/wezterm/](terminal/wezterm/) |
 | Alacritty | ✅ Complete | [terminal/alacritty/](terminal/alacritty/) |
+| Windows Terminal (including WSL profiles) | ✅ Complete | [terminal/windows-terminal/](terminal/windows-terminal/) |
 | **TUI Tools** | | |
 | tmux | ✅ Complete | [tmux/](tmux/) |
 | delta | ✅ Complete | [delta/](delta/) |
@@ -82,6 +83,13 @@ make install-dark      # Deploy only dark themes
 ```
 
 `Makefile` respects `XDG_CONFIG_HOME` for install and restore paths, and falls back to `~/.config` when unset.
+
+Windows Terminal schemes are provided separately under
+[`terminal/windows-terminal/`](terminal/windows-terminal/), because Windows
+Terminal stores them in its Windows JSON settings file rather than a WSL
+configuration directory. Apply the same scheme to a WSL profile's
+`colorScheme` property; WSL sessions inherit the Windows Terminal profile
+colors.
 
 You can print recommended environment exports for each variant:
 
@@ -143,6 +151,7 @@ Backups are stored in `backups/YYYYMMDD-HHMMSS/` and are git-ignored.
 | **Kitty** | `~/.config/kitty/kitty.conf` → `include ~/.config/kitty/colors/designless-dark.conf` |
 | **Alacritty** | `~/.config/alacritty/alacritty.yml` → `import: [~/.config/alacritty/colors/designless-dark.yml]` |
 | **WezTerm** | `~/.config/wezterm/wezterm.lua` → `config.color_scheme = "designless-dark"` |
+| **Windows Terminal** | Settings → Open JSON file → add a scheme from [terminal/windows-terminal/](terminal/windows-terminal/); set the profile's `colorScheme` to `Designless Dark` or `Designless Light` |
 | **tmux** | `~/.config/tmux/tmux.conf` → `source-file ~/.config/tmux/designless-dark.conf` |
 | **delta** | `~/.config/git/config` → `[delta]` section → `features = designless-dark` |
 | **eza** | Handled via `.zshrc` (`EZA_CONFIG_DIR` auto-selects light/dark) |

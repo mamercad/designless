@@ -7,10 +7,10 @@ Complete inventory of all Designless theme implementations and their status.
 | Category | Count | Status |
 |----------|-------|--------|
 | VS Code & Editors | 3 | 3 complete |
-| Terminal Emulators | 5 | 5 complete |
+| Terminal Emulators | 6 | 6 complete |
 | TUI Tools | 5 | 5 complete |
 | Apps & Skins | 3 | 3 complete |
-| **Total** | **16** | **16 complete** |
+| **Total** | **17** | **17 complete** |
 
 The Makefile installs terminal, TUI, and editor artifacts only (**24 files**, **12 tools**). **Slack** is documented and versioned under `slack/` but applied manually in the Slack desktop app (paste theme string).
 
@@ -43,6 +43,7 @@ The Makefile installs terminal, TUI, and editor artifacts only (**24 files**, **
 | **Kitty** | `designless-light.conf`, `designless-dark.conf` | GPU-based terminal |
 | **WezTerm** | `designless-light.toml`, `designless-dark.toml` | Modern cross-platform terminal |
 | **Alacritty** | `designless-light.yml`, `designless-dark.yml` | GPU-accelerated; YAML config |
+| **Windows Terminal** | `designless-light.json`, `designless-dark.json` | Windows Terminal schemes; also used by WSL profiles |
 
 ### TUI Tools
 

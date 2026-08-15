@@ -1,0 +1,23 @@
+{
+  "name": "Designless Dark",
+  "background": "#090807",
+  "foreground": "#E5DDD0",
+  "cursorColor": "#FF4719",
+  "selectionBackground": "#3D3530",
+  "black": "#181614",
+  "red": "#D71921",
+  "green": "#5AB87A",
+  "yellow": "#E8A030",
+  "blue": "#4A8FD9",
+  "purple": "#9575CD",
+  "cyan": "#26C6C6",
+  "white": "#E5DDD0",
+  "brightBlack": "#3A3632",
+  "brightRed": "#FF3B3B",
+  "brightGreen": "#7DD89A",
+  "brightYellow": "#FFB84D",
+  "brightBlue": "#70ADEC",
+  "brightPurple": "#B39DDB",
+  "brightCyan": "#4DD9D9",
+  "brightWhite": "#FFFFFF"
+}

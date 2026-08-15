@@ -11,6 +11,12 @@ Designless themes for terminal emulators.
 | Kitty | [kitty/](kitty/) |
 | WezTerm | [wezterm/](wezterm/) |
 | Alacritty | [alacritty/](alacritty/) |
+| Windows Terminal (including WSL profiles) | [windows-terminal/](windows-terminal/) |
+
+Windows Terminal schemes are installed by copying a scheme object into the
+top-level `schemes` array in its `settings.json`; see
+[windows-terminal/README.md](windows-terminal/README.md) for the WSL profile
+`colorScheme` example.
 
 ## ANSI Colors
 

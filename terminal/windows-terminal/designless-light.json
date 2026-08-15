@@ -1,0 +1,23 @@
+{
+  "name": "Designless Light",
+  "background": "#FFFFFF",
+  "foreground": "#111111",
+  "cursorColor": "#FF4719",
+  "selectionBackground": "#DDD7D1",
+  "black": "#111111",
+  "red": "#C0000A",
+  "green": "#1E6B3C",
+  "yellow": "#7A4A00",
+  "blue": "#1050A0",
+  "purple": "#5A2D9A",
+  "cyan": "#006E6E",
+  "white": "#3A3530",
+  "brightBlack": "#555050",
+  "brightRed": "#E8001A",
+  "brightGreen": "#2A8A50",
+  "brightYellow": "#9A5E00",
+  "brightBlue": "#1A6ACC",
+  "brightPurple": "#7A40C0",
+  "brightCyan": "#008A8A",
+  "brightWhite": "#6B6560"
+}
