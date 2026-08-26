@@ -1,0 +1,91 @@
+name: digitalocean-dark
+description: DigitalOcean Dark — deep navy cloud with bright blue focus states
+
+colors:
+  banner_border: "#325553"
+  banner_title: "#E5ECEB"
+  banner_accent: "#0069FF"
+  banner_dim: "#6F908C"
+  banner_text: "#C9D6D4"
+  ui_accent: "#0069FF"
+  ui_label: "#9FDDFF"
+  ui_ok: "#68D391"
+  ui_error: "#FF7B8A"
+  ui_warn: "#FFE175"
+  prompt: "#0069FF"
+  input_rule: "#325553"
+  response_border: "#0069FF"
+  status_bar_bg: "#000C2A"
+  status_bar_text: "#E5ECEB"
+  status_bar_strong: "#0069FF"
+  status_bar_dim: "#8A96B5"
+  status_bar_good: "#68D391"
+  status_bar_warn: "#FFE175"
+  status_bar_bad: "#FFAF8C"
+  status_bar_critical: "#FF7B8A"
+  session_label: "#0069FF"
+  session_border: "#4D5B7C"
+  voice_status_bg: "#000C2A"
+  selection_bg: "#13302E"
+  completion_menu_bg: "#000C2A"
+  completion_menu_current_bg: "#13302E"
+  completion_menu_meta_bg: "#000A0A"
+  completion_menu_meta_current_bg: "#1F403E"
+
+spinner:
+  waiting_faces:
+    - "(do)"
+    - "(· )"
+    - "( ·)"
+    - "(··)"
+  thinking_faces:
+    - "(do)"
+    - "(//)"
+    - "(-- )"
+    - "( --)"
+  thinking_verbs:
+    - "provisioning droplets"
+    - "routing the request"
+    - "scaling the control plane"
+    - "crossing the Atlantic"
+    - "checking the region"
+    - "keeping it simple"
+  wings:
+    - ["⟪#", "#⟫"]
+    - ["⟪·", "·⟫"]
+    - ["⟪/", "/⟫"]
+
+branding:
+  agent_name: "DigitalOcean Hermes"
+  welcome: "Welcome to DigitalOcean Hermes — Dark. Type your message or /help for commands."
+  goodbye: "Goodbye. ▌"
+  response_label: " ▌ DigitalOcean Hermes "
+  prompt_symbol: "▌"
+  help_header: "▌ Available Commands"
+
+tool_prefix: "│"
+
+tool_emojis:
+  terminal: "▣"
+  read_file: "▤"
+  write_file: "▥"
+  patch: "▨"
+  search_files: "⌕"
+  web_search: "◌"
+  browser_navigate: "◇"
+  computer_use: "▧"
+
+banner_logo: |
+  [bold #E5ECEB]██████╗ ██╗ ██████╗ ██╗████████╗ █████╗ ██╗      ██████╗  ██████╗███████╗ █████╗ ███╗   ██╗[/]
+  [#E5ECEB]██╔══██╗██║██╔════╝ ██║╚══██╔══╝██╔══██╗██║     ██╔══██╗██╔════╝██╔════╝██╔══██╗████╗  ██║[/]
+  [#0069FF]██║  ██║██║██║  ███╗██║   ██║   ███████║██║     ██║  ██║██║     ██║     ███████║██╔██╗ ██║[/]
+  [#9FDDFF]██║  ██║██║██║   ██║██║   ██║   ██╔══██║██║     ██║  ██║██║     ██║     ██╔══██║██║╚██╗██║[/]
+  [#6F908C]██████╔╝██║╚██████╔╝██║   ██║   ██║  ██║███████╗██████╔╝╚██████╗╚██████╗██║  ██║██║ ╚████║[/]
+  [#325553]╚═════╝ ╚═╝ ╚═════╝ ╚═╝   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═════╝  ╚═════╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═══╝[/]
+
+banner_hero: |
+  [#325553]┌──────────────────────────────┐[/]
+  [#325553]│[/][#E5ECEB] build and deploy            [/][#325553]│[/]
+  [#325553]│[/][#0069FF] the cloud for builders       [/][#325553]│[/]
+  [#325553]│[/][#8A96B5] simple infrastructure          [/][#325553]│[/]
+  [#325553]└──────────────────────────────┘[/]

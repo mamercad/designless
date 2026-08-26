@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **DigitalOcean Hermes Agent CLI skins**: `hermes/digitalocean-light.yaml` and `hermes/digitalocean-dark.yaml`, based on DigitalOcean's current web palette.
+
 ## [1.2.0] - 2026-05-19
 
 ### Added

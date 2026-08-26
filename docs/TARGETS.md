@@ -31,7 +31,7 @@ The Makefile installs terminal, TUI, and editor artifacts only (**24 files**, **
 | Target | Files | Notes |
 |--------|-------|-------|
 | **Slack** | `designless-dark`, `designless-light` | Sidebar **Custom theme** (10 hex values per variant); see [slack/README.md](../slack/README.md); not deployed by `make install` |
-| **Hermes Agent** | `hermes/designless-light.yaml`, `hermes/designless-dark.yaml` | CLI skin YAML; copy to `~/.hermes/skins/`; activate via `/skin designless-dark` or `hermes config set display.skin designless-dark` |
+| **Hermes Agent** | `hermes/designless-light.yaml`, `hermes/designless-dark.yaml`, `hermes/digitalocean-light.yaml`, `hermes/digitalocean-dark.yaml` | CLI skin YAML; copy to `~/.hermes/skins/`; activate via `/skin designless-dark` or `/skin digitalocean-dark` |
 | **Hermes Dashboard** | `designless-light.css`, `designless-dark.css` | Plain CSS custom-property skins for dashboard UI; see [web/README.md](../web/README.md) |
 
 ### Terminal Emulators
