@@ -56,10 +56,10 @@ spinner:
     - ["⟪/", "/⟫"]
 
 branding:
-  agent_name: "DigitalOcean Hermes"
-  welcome: "Welcome to DigitalOcean Hermes — Dark. Type your message or /help for commands."
+  agent_name: "DigitalOcean Sammy"
+  welcome: "Welcome to DigitalOcean Sammy — Dark. Type your message or /help for commands."
   goodbye: "Goodbye. ▌"
-  response_label: " ▌ DigitalOcean Hermes "
+  response_label: " ▌ DigitalOcean Sammy "
   prompt_symbol: "▌"
   help_header: "▌ Available Commands"
 
